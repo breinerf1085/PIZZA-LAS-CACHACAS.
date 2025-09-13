@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Las Cachacas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="titulo">𝓹𝓲𝔃𝔃𝓪 𝓵𝓪𝓼 𝓬𝓪𝑐𝓱𝓪𝓬𝓪𝓼</h1>
+    <p class="contacto">📞 +57 319 6898605 | Nequi: 3112092407</p>
+  </header>
+
+  <!-- Mensajes motivadores -->
+  <section class="mensajes">
+    <p id="slogan" class="slogan"></p>
+  </section>
+
+  <main>
+    <section class="menu">
+      <h2>Menú</h2>
+      <div class="items">
+        <div class="item">
+          <img src="https://irecetasfaciles.com/wp-content/uploads/2020/03/pizza-hawaiana.jpg" alt="Pizza Hawaiana">
+          <h3>Hawaiana</h3>
+          <p>$5.000 porción</p>
+          <button onclick="addToCart('Pizza Hawaiana', 5000)">Añadir</button>
+        </div>
+        <div class="item">
+          <img src="https://www.novachef.es/media/images/pizza-jamon-queso.jpg" alt="Pizza Jamón">
+          <h3>Jamón</h3>
+          <p>$5.000 porción</p>
+          <button onclick="addToCart('Pizza Jamón', 5000)">Añadir</button>
+        </div>
+        <div class="item">
+          <img src="https://7diasdesabor.com/wp-content/uploads/2021/09/1074e771730f75d4531ba8d8524c231f369.jpg" alt="Pizza Pollo">
+          <h3>Pollo</h3>
+          <p>$5.000 porción</p>
+          <button onclick="addToCart('Pizza Pollo', 5000)">Añadir</button>
+        </div>
+        <div class="item">
+          <img src="https://aprisapizza.com/wp-content/uploads/2022/02/RANCHERA.jpg" alt="Pizza Ranchera">
+          <h3>Ranchera</h3>
+          <p>$5.000 porción</p>
+          <button onclick="addToCart('Pizza Ranchera', 5000)">Añadir</button>
+        </div>
+        <div class="item">
+          <img src="https://st2.depositphotos.com/1441511/9128/i/450/depositphotos_91282250-stock-photo-eating-food-people-taking-pizza.jpg" alt="Pizza Familiar Personalizada">
+          <h3>Pizza Familiar</h3>
+          <p>Personaliza tu pizza</p>
+          <button onclick="personalizarFamiliar()">Personalizar</button>
+        </div>
+        <div class="item">
+          <img src="https://www.noticiasneo.com/sites/default/files/2023-01/bebidasNAok.png" alt="Bebida">
+          <h3>Bebida</h3>
+          <p>En espera</p>
+          <button onclick="askDrink()">Consultar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cart">
+      <h2>Carrito 🛒</h2>
+      <ul id="cart-list"></ul>
+      <p id="total">Total: $0</p>
+      <button onclick="checkout()">Finalizar pedido</button>
+      <button onclick="clearCart()">Borrar carrito</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Pizza Las Cachacas. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
